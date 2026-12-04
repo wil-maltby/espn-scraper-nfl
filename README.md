@@ -125,5 +125,5 @@ print(game_log)
 
 Pull requests are welcome. For any questions or support, feel free to reach out!
 
-- Wil Maltby (https://github.com/wilt-fova)
+- Wil Maltby (https://github.com/wil-maltby)
 - Email: wilmaltby0618@gmail.com
